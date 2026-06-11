@@ -1,0 +1,69 @@
+{
+  "title": "Quick Tomato Egg Bhurji",
+  "description": "A beginner-friendly Indian-style scrambled egg dish with a precise cooking timeline.",
+  "servings": 2,
+  "prep_time_minutes": 8,
+  "cook_time_minutes": 12,
+  "total_time_minutes": 20,
+  "ingredients": [
+    {"item": "eggs", "amount": "3", "notes": "beaten"},
+    {"item": "onion", "amount": "1 small", "notes": "finely chopped"},
+    {"item": "tomatoes", "amount": "2 medium", "notes": "finely chopped"},
+    {"item": "cooking oil", "amount": "2 teaspoons", "notes": ""},
+    {"item": "salt", "amount": "1/3 teaspoon", "notes": "adjust to taste"},
+    {"item": "chilli powder", "amount": "1/4 teaspoon", "notes": "optional"}
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "start_minute": 0,
+      "title": "Heat the pan",
+      "ingredients_to_add": [{"item": "cooking oil", "amount": "2 teaspoons"}],
+      "instruction": "Place a pan on medium heat and add the oil.",
+      "heat": "medium",
+      "duration_seconds": 45,
+      "wait_activity": "Keep the chopped onion and tomatoes beside the stove.",
+      "tip": "The oil should shimmer lightly but should not smoke."
+    },
+    {
+      "step_number": 2,
+      "start_minute": 0.8,
+      "title": "Cook the onion",
+      "ingredients_to_add": [{"item": "onion", "amount": "1 small"}],
+      "instruction": "Add the onion and stir until it becomes soft and lightly golden.",
+      "heat": "medium",
+      "duration_seconds": 180,
+      "wait_activity": "Beat the eggs and check that the tomatoes are ready.",
+      "tip": "Stir every 20 to 30 seconds so the onion cooks evenly."
+    },
+    {
+      "step_number": 3,
+      "start_minute": 3.8,
+      "title": "Cook the tomatoes and spices",
+      "ingredients_to_add": [
+        {"item": "tomatoes", "amount": "2 medium"},
+        {"item": "salt", "amount": "1/3 teaspoon"},
+        {"item": "chilli powder", "amount": "1/4 teaspoon"}
+      ],
+      "instruction": "Add the tomatoes, salt, and chilli powder. Cook until the tomatoes soften.",
+      "heat": "medium",
+      "duration_seconds": 240,
+      "wait_activity": "Clean the cutting board and keep a serving plate ready.",
+      "tip": "Press the tomato pieces gently with the spoon to help them break down."
+    },
+    {
+      "step_number": 4,
+      "start_minute": 7.8,
+      "title": "Add and cook the eggs",
+      "ingredients_to_add": [{"item": "eggs", "amount": "3 beaten eggs"}],
+      "instruction": "Reduce to low heat, add the eggs, and stir gently until no liquid egg remains.",
+      "heat": "low",
+      "duration_seconds": 180,
+      "wait_activity": "Warm the serving plate or prepare bread or roti if available.",
+      "tip": "Remove the pan just before the eggs look completely dry because they continue cooking from residual heat."
+    }
+  ],
+  "allergy_warning": ["Contains eggs."],
+  "food_safety_notes": ["Cook the eggs until no liquid egg remains and serve immediately."],
+  "review_notes": []
+}
